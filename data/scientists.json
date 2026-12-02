@@ -1,6 +1,6 @@
 {
  "note": "Citation figures are read from each scientist's public Google Scholar profile, in a browser, once a month (Google refuses requests from GitHub's servers). NIH grants come from NIH RePORTER (grants on which the scientist is PI or one of multiple PIs) and are refreshed by pipeline/update_metrics.py on the first of each month.",
- "updated": "2026-11-21",
+ "updated": "2026-12-02",
  "scientists": [
   {
    "id": "hare",
@@ -13,14 +13,14 @@
     "http://www.hare.org/"
    ],
    "scholar": {
-    "citations": 95472,
-    "citations_since": 18773,
+    "citations": 95577,
+    "citations_since": 18877,
     "h_index": 132,
     "h_index_since": 60,
-    "i10_index": 288,
+    "i10_index": 287,
     "i10_index_since": 180,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [],
@@ -45,14 +45,14 @@
     "https://www.lsu.edu/hss/psychology/faculty/clinical/frick.php"
    ],
    "scholar": {
-    "citations": 74200,
-    "citations_since": 20608,
+    "citations": 74339,
+    "citations_since": 20709,
     "h_index": 129,
     "h_index_since": 71,
     "i10_index": 311,
     "i10_index_since": 254,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [
@@ -88,14 +88,14 @@
     "https://crim.sas.upenn.edu/people/adrian-raine"
    ],
    "scholar": {
-    "citations": 65533,
-    "citations_since": 16661,
+    "citations": 65623,
+    "citations_since": 16732,
     "h_index": 130,
     "h_index_since": 63,
     "i10_index": 450,
-    "i10_index_since": 301,
+    "i10_index_since": 300,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [
@@ -191,14 +191,14 @@
    "blurb": "A noted authority on psychopathy and anxiety disorders, and the author of the Violence Inhibition Mechanism model.",
    "website": null,
    "scholar": {
-    "citations": 63550,
-    "citations_since": 15957,
+    "citations": 63639,
+    "citations_since": 16028,
     "h_index": 121,
     "h_index_since": 66,
-    "i10_index": 305,
-    "i10_index_since": 253,
+    "i10_index": 306,
+    "i10_index_since": 254,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [
@@ -247,14 +247,14 @@
     "https://kentkiehl.com/"
    ],
    "scholar": {
-    "citations": 40657,
-    "citations_since": 12505,
+    "citations": 40737,
+    "citations_since": 12579,
     "h_index": 102,
     "h_index_since": 57,
     "i10_index": 253,
     "i10_index_since": 231,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [
@@ -434,14 +434,14 @@
     "https://drru-research.org/"
    ],
    "scholar": {
-    "citations": 38853,
-    "citations_since": 16398,
+    "citations": 38970,
+    "citations_since": 16502,
     "h_index": 97,
-    "h_index_since": 67,
-    "i10_index": 235,
-    "i10_index_since": 208,
+    "h_index_since": 68,
+    "i10_index": 236,
+    "i10_index_since": 210,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [],
@@ -463,14 +463,14 @@
    "blurb": "Best known for his research on attentional processes in psychopathy.",
    "website": null,
    "scholar": {
-    "citations": 31687,
-    "citations_since": 5423,
+    "citations": 31720,
+    "citations_since": 5453,
     "h_index": 92,
     "h_index_since": 43,
     "i10_index": 159,
-    "i10_index_since": 111,
+    "i10_index_since": 112,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [
@@ -542,14 +542,14 @@
     "http://www.conductproblems.com/team/eva-kimonis/"
    ],
    "scholar": {
-    "citations": 13757,
-    "citations_since": 6410,
+    "citations": 13804,
+    "citations_since": 6452,
     "h_index": 64,
     "h_index_since": 46,
-    "i10_index": 109,
-    "i10_index_since": 101,
+    "i10_index": 110,
+    "i10_index_since": 102,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [],
@@ -574,14 +574,14 @@
     "https://aglenn.people.ua.edu/"
    ],
    "scholar": {
-    "citations": 7925,
-    "citations_since": 3030,
+    "citations": 7941,
+    "citations_since": 3046,
     "h_index": 38,
     "h_index_since": 31,
     "i10_index": 70,
     "i10_index_since": 54,
     "since_year": 2021,
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-02"
    },
    "nih": {
     "profile_ids": [
